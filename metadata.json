@@ -1,0 +1,6 @@
+{
+  "name": "Chaudhary Dry Cleaners",
+  "description": "Royal Dry Cleaning, Steam Press, Royal Roll Press & Doorstep Pickup by Akash at Opposite Medipoint Hospital (Sarojini), Aundh, Pune — 411007 (+91 98925 46581).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
